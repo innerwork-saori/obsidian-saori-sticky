@@ -13,6 +13,7 @@ A sticky-note theme for [Obsidian](https://obsidian.md): paper cards, masking ta
 - **Light mode**: a cream desk with bright yellow notes.
 - **Dark mode**: a warm charcoal desk with bright paper cards.
 - Callouts become colored sticky notes, and quotes are held up with tape.
+- Small notes in the sidebar change color with folder depth.
 - Properties look like an index card, and code blocks like grid paper.
 - Bases kanban cards become sticky notes with tape and folded corners. Bases tables have striped rows.
 
@@ -21,6 +22,7 @@ A sticky-note theme for [Obsidian](https://obsidian.md): paper cards, masking ta
 - **淺色模式**：奶油色桌面、亮黃色便利貼。
 - **深色模式**：暖炭色桌面、亮色紙張。
 - callout 是彩色便利貼，引用上面貼著膠帶。
+- 側欄的小便利貼依資料夾層級換顏色。
 - 屬性像索引卡，程式碼區塊像方格紙。
 - Bases 看板卡片是有膠帶和折角的便利貼，Bases 表格橫列換色。
 
